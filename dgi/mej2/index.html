@@ -47,12 +47,12 @@
 
     <section class="slide model-slide" data-key="inversion" data-title="Modelo de inversión" aria-hidden="true">
       <div><p class="eyebrow">Inversión 100% cash</p><h2 class="section-title">Capital propio.<br>Sin crédito.</h2><p class="lede">El inversionista cubre terreno, construcción, honorarios NorthReach y permisos. No hay deuda, originación ni intereses.</p><div class="model-control"><h3>Aportación total</h3><strong style="font-size:2rem">$339,458.00</strong><p>Incluye $20,000 de NorthReach y $2,000 de diseño / permisos.</p></div></div>
-      <div class="model-results"><article class="metric hero"><span>Retorno sobre capital durante el proyecto</span><strong id="roi">—</strong></article><article class="metric"><span>Aportación total de el inversionista</span><b id="equity">—</b></article><article class="metric"><span>Utilidad proyectada</span><b id="profit">—</b></article><article class="metric"><span>Equivalente anualizado*</span><b id="annualized">—</b></article><article class="metric"><span>Costo financiero modelado</span><b id="finance-cost">—</b></article><div class="model-table"><div><span>Costo base del desarrollo</span><b>$339,458.00</b></div><div><span>Costos de crédito</span><b id="closing-cost">—</b></div><div><span>Intereses proyectados</span><b id="interest-cost">—</b></div><div class="total"><span>Costo total del proyecto</span><b id="total-cost">—</b></div><div><span>Venta esperada</span><b>$395,370.00</b></div><div><span>Costos de venta · 6%</span><b>($23,722.20)</b></div><div class="total"><span>Venta neta</span><b>$371,647.80</b></div></div><p class="fine" style="grid-column:1/-1">*Equivalente compuesto suponiendo recuperación del capital al terminar el mes 3. No es TIR ni rendimiento garantizado. Escenario sin deuda ni gastos financieros.</p></div>
+      <div class="model-results"><article class="metric hero"><span>Retorno sobre capital durante el proyecto</span><strong id="roi">—</strong></article><article class="metric"><span>Aportación total del inversionista</span><b id="equity">—</b></article><article class="metric"><span>Utilidad proyectada</span><b id="profit">—</b></article><article class="metric"><span>Equivalente anualizado*</span><b id="annualized">—</b></article><article class="metric"><span>Costo financiero modelado</span><b id="finance-cost">—</b></article><div class="model-table"><div><span>Costo base del desarrollo</span><b>$339,458.00</b></div><div><span>Costos de crédito</span><b id="closing-cost">—</b></div><div><span>Intereses proyectados</span><b id="interest-cost">—</b></div><div class="total"><span>Costo total del proyecto</span><b id="total-cost">—</b></div><div><span>Venta esperada</span><b>$395,370.00</b></div><div><span>Costos de venta · 6%</span><b>($23,722.20)</b></div><div class="total"><span>Venta neta</span><b>$371,647.80</b></div></div><p class="fine" style="grid-column:1/-1">*Equivalente compuesto suponiendo recuperación del capital al terminar el mes 6 (3 meses de construcción + 3 de venta). No es TIR ni rendimiento garantizado. Escenario sin deuda ni gastos financieros.</p></div>
     </section>
 
     <section class="slide flow-slide" data-key="flujo" data-title="Proyección de flujo" aria-hidden="true">
-      <div class="flow-intro"><div><p class="eyebrow">Construcción · tres meses</p><h2 class="section-title">Proyección de flujo.</h2></div><p>El inversionista aporta el desembolso inicial y las tres fases de construcción con capital propio. Recibe la venta neta al salir, sin pago de deuda.</p></div>
-      <div class="table-wrap"><table class="flow-table"><thead><tr><th>Concepto</th><th>Cierre</th><th>Mes 1</th><th>Mes 2</th><th>Mes 3</th><th>Salida</th><th>Total</th></tr></thead><tbody id="flow-body"></tbody></table><div class="flow-foot"><span id="flow-note">—</span><span>Valores negativos representan salidas de efectivo.</span></div></div>
+      <div class="flow-intro"><div><p class="eyebrow">3 meses de construcción + 3 meses de venta</p><h2 class="section-title">Proyección de flujo.</h2></div><p>El inversionista aporta el desembolso inicial y las tres fases de construcción con capital propio. Recibe la venta neta al salir, sin pago de deuda.</p></div>
+      <div class="table-wrap"><table class="flow-table"><thead><tr><th>Concepto</th><th>Cierre</th><th>Mes 1</th><th>Mes 2</th><th>Mes 3</th><th>Mes 4 · venta</th><th>Mes 5 · venta</th><th>Mes 6 · cierre</th><th>Total</th></tr></thead><tbody id="flow-body"></tbody></table><div class="flow-foot"><span id="flow-note">—</span><span>Valores negativos representan salidas de efectivo.</span></div></div>
     </section>
 
     <section class="slide sensitivity" data-key="salida" data-title="Estrategia de salida" aria-hidden="true">
@@ -67,7 +67,7 @@
     const USD=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',minimumFractionDigits:2});
     const USD0=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
     const PCT=new Intl.NumberFormat('en-US',{style:'percent',minimumFractionDigits:2,maximumFractionDigits:2});
-    const C={land:80000,construction:237458,developer:20000,permits:2000,sale:395370,sellingRate:.06,rate:.0949,origination:.0225,fixedLoanFees:5778.9875,maxLoan:245817,initialAdvance:8359,months:3,lenderArv:378180};
+    const C={land:80000,construction:237458,developer:20000,permits:2000,sale:395370,sellingRate:.06,rate:.0949,origination:.0225,fixedLoanFees:5778.9875,maxLoan:245817,initialAdvance:8359,months:3,exitMonths:3,lenderArv:378180};
     const baseCost=C.land+C.construction+C.developer+C.permits;
     const netSale=C.sale*(1-C.sellingRate);
     const clamp=n=>Math.max(0,Math.min(C.maxLoan,Number(n)||0));
@@ -76,21 +76,18 @@
       let remaining=loan-initialDraw,outstanding=initialDraw,interest=0;
       const months=[];
       for(let i=0;i<C.months;i++){const draw=Math.min(constructionDraw,remaining);remaining-=draw;outstanding+=draw;const monthlyInterest=outstanding*C.rate/12;interest+=monthlyInterest;months.push({draw,outstanding,interest:monthlyInterest,construction:constructionDraw});}
-      const total=baseCost+closing+interest,equity=total-loan,profit=netSale-total,roi=equity?profit/equity:0,annualized=Math.pow(1+roi,12/C.months)-1;
+      const total=baseCost+closing+interest,equity=total-loan,profit=netSale-total,roi=equity?profit/equity:0,annualized=Math.pow(1+roi,12/(C.months+C.exitMonths))-1;
       return {loan,closing,initialDraw,months,interest,total,equity,profit,roi,annualized,roc:profit/total,breakEven:total/(1-C.sellingRate)};
     }
     
     function parseMoney(v){return clamp(String(v).replace(/[^0-9.]/g,''));}
     function moneyCell(v){const cls=v<0?'negative':v>0?'positive':'';return `<td class="${cls}">${v===0?'—':USD.format(v)}</td>`}
     function renderFlow(m){
-      const dev=[10000,5000,5000,0],construction=[0,...m.months.map(x=>x.construction)],interest=[0,...m.months.map(x=>x.interest)],loanDraw=[m.initialDraw,...m.months.map(x=>x.draw)];
-      const closingCosts=[m.closing,0,0,0],land=[C.land,0,0,0],permits=[C.permits,0,0,0];
-      const partner=[0,1,2,3].map(i=>land[i]+dev[i]+permits[i]+construction[i]+closingCosts[i]+interest[i]-loanDraw[i]);
-      const rows=[
-        ['Terreno',[-C.land,0,0,0,0],-C.land],['Developer fee',[-10000,-5000,-5000,0,0],-C.developer],['Diseño / permisos',[-C.permits,0,0,0,0],-C.permits],['Construcción',[0,...m.months.map(x=>-x.construction),0],-C.construction],['Venta',[0,0,0,0,C.sale],C.sale],['Costos de venta',[0,0,0,0,-C.sale*C.sellingRate],-C.sale*C.sellingRate],['Aportación de el inversionista',partner.map(x=>-x).concat(netSale-m.loan),m.profit]
-      ];
-      document.getElementById('flow-body').innerHTML=rows.map(([label,vals,total],idx)=>`<tr class="${label==='Aportación de el inversionista'?'highlight':''}"><td>${label}</td>${vals.map(moneyCell).join('')}${moneyCell(total)}</tr>`).join('');
-      document.getElementById('flow-note').textContent='100% capital propio · Sin deuda, originación ni intereses';
+      const land=[C.land,0,0,0,0,0,0],dev=[10000,5000,5000,0,0,0,0],permits=[C.permits,0,0,0,0,0,0],construction=[0,...m.months.map(x=>x.construction),0,0,0];
+      const partner=land.map((x,i)=>-(x+dev[i]+permits[i]+construction[i]));partner[6]+=netSale;
+      const rows=[['Terreno',land.map(x=>-x)],['Developer fee',dev.map(x=>-x)],['Diseño / permisos',permits.map(x=>-x)],['Construcción',construction.map(x=>-x)],['Venta',[0,0,0,0,0,0,C.sale]],['Costos de venta',[0,0,0,0,0,0,-C.sale*C.sellingRate]],['Flujo del inversionista',partner]];
+      document.getElementById('flow-body').innerHTML=rows.map(([label,vals])=>'<tr class="'+(label==='Flujo del inversionista'?'highlight':'')+'"><td>'+label+'</td>'+vals.map(moneyCell).join('')+moneyCell(vals.reduce((a,b)=>a+b,0))+'</tr>').join('');
+      document.getElementById('flow-note').textContent='100% capital propio · 3 meses de obra + 3 de venta · cobro al final del mes 6 · sin deuda ni intereses';
     }
     function renderModel(value){const m=model(value);document.getElementById('roi').textContent=PCT.format(m.roi);document.getElementById('equity').textContent=USD.format(m.equity);document.getElementById('profit').textContent=USD.format(m.profit);document.getElementById('annualized').textContent=PCT.format(m.annualized);document.getElementById('finance-cost').textContent=USD.format(m.closing+m.interest);document.getElementById('closing-cost').textContent=USD.format(m.closing);document.getElementById('interest-cost').textContent=USD.format(m.interest);document.getElementById('total-cost').textContent=USD.format(m.total);document.getElementById('break-even').textContent=USD0.format(m.breakEven);renderFlow(m)}
     renderModel(0);
