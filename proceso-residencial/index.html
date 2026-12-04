@@ -180,36 +180,36 @@
 .dots{min-width:0;max-width:220px;overflow-x:auto;overflow-y:hidden;padding:6px 3px;scrollbar-width:none}
 .dots::-webkit-scrollbar{display:none}
 .dots button{flex:0 0 12px}
-.overview-layout{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:4vw;align-items:center}
-.overview-copy .section-title{font-size:clamp(2.3rem,3.7vw,4rem);line-height:1.05;margin:0 0 20px;letter-spacing:-.035em}
-.overview-metrics{display:grid;gap:0;margin:24px 0 18px}
-.overview-metrics>div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid var(--line)}
-.overview-metrics dt{font-size:1rem;color:var(--muted)}
-.overview-metrics dd{margin:0;color:var(--green);font:700 1.6rem/1.2 Georgia,serif;white-space:nowrap}
-.overview-metrics dd small{font:400 .875rem/1.2 Inter,Arial,sans-serif}
-.overview-copy-note{font-size:1rem;line-height:1.5;color:var(--muted);margin:0;max-width:480px}
-.project-calendar{--calendar-label:160px;--calendar-gap:14px;min-width:0;padding:24px;background:var(--white);border:1px solid var(--line)}
-.project-calendar-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 14px;margin-bottom:20px}
-.project-calendar-heading h2{font:700 1.15rem/1.3 Inter,Arial,sans-serif;margin:0;color:var(--green)}
-.project-calendar-heading>span{font-size:.875rem;color:var(--muted)}
-.calendar-axis,.calendar-rows>li{display:grid;grid-template-columns:var(--calendar-label) minmax(0,1fr);gap:var(--calendar-gap);align-items:center}
-.calendar-axis{font-size:.875rem;color:var(--muted);margin-bottom:16px}
-.calendar-months,.calendar-track{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;min-width:0}
-.calendar-months{text-align:center;line-height:1.3}
-.calendar-rows{display:grid;gap:13px;list-style:none;padding:0;margin:0}
-.calendar-phase{font-size:.875rem;line-height:1.35;color:var(--ink)}
-.calendar-track{height:12px;border-radius:3px;background:repeating-linear-gradient(to right,rgba(104,115,111,.09) 0,rgba(104,115,111,.09) calc(10% - 2px),transparent calc(10% - 2px),transparent 10%)}
-.calendar-bar{grid-column:var(--start)/span var(--span);grid-row:1;height:12px;border-radius:3px}
-.calendar-bar.preparation{background:var(--sand)}
-.calendar-bar.work{background:var(--green)}
-.calendar-bar.delivery-window{border:1px dashed var(--green);background:rgba(18,63,54,.12)}
-.calendar-key{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:20px;color:var(--muted);font-size:.875rem;line-height:1.3}
-.calendar-key span{display:flex;align-items:center;gap:6px}
-.calendar-key span:before{content:"";width:10px;height:10px;border-radius:2px;background:var(--green);flex:none}
-.calendar-key .key-preparation:before{background:var(--sand)}
-.calendar-key .key-window:before{background:rgba(18,63,54,.12);border:1px dashed var(--green)}
-.overview-exit{display:grid;gap:5px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-size:.875rem;line-height:1.4}
-.overview-exit strong{color:var(--green);font-size:1rem}.overview-exit span{color:var(--muted)}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .projects-content{display:grid;gap:18px;min-width:0}
 .projects-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px 24px}
 .projects-heading .eyebrow{margin-bottom:10px}
@@ -224,34 +224,90 @@
 .projects-close p{margin:0;color:var(--muted);font-size:.875rem;line-height:1.4}
 .projects-close .contact-cta{margin:0;font-size:.9375rem;padding:10px 16px}
 @media(max-width:1200px){.phase-timeline a{flex:0 0 100px}}
-@media(min-width:901px) and (max-width:1200px){.project-calendar{--calendar-label:135px;--calendar-gap:10px;padding:18px}.overview-layout{grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:3vw}}
-@media(max-width:1000px){
- .overview-layout{grid-template-columns:minmax(0,1fr);gap:24px}
- .overview-metrics{grid-template-columns:repeat(3,minmax(0,1fr));margin:20px 0 16px}
- .overview-metrics>div{display:block;padding:12px 10px 0 0}
- .overview-metrics>div+div{padding-left:14px;border-left:1px solid var(--line)}
- .overview-metrics dt{font-size:.875rem;margin-bottom:8px}
- .overview-metrics dd{font-size:1.5rem}
- .overview-copy .commercial-lede{margin-bottom:0}
-}
+
+
 @media(max-width:900px){.controls{gap:8px}.controls>button{font-size:.875rem}.dots{max-width:110px;gap:6px}.dots button{flex-basis:8px;width:8px;height:8px}}
 @media(max-width:600px){
- .overview-copy .section-title{font-size:clamp(2rem,7vw,3rem)}
- .project-calendar{--calendar-label:102px;--calendar-gap:8px;padding:16px 12px}
- .project-calendar-heading{margin-bottom:16px}
- .calendar-months,.calendar-track{gap:2px}
- .calendar-months span:nth-child(even):not(:last-child),.calendar-months span:nth-child(9){visibility:hidden}
- .calendar-rows{gap:14px}
- .calendar-key{gap:10px 12px}
- .overview-metrics dd{font-size:1.3rem;white-space:normal}
- .overview-metrics dd small{display:block;margin-top:3px}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  .projects-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
  .project-tile img{height:clamp(110px,25vw,150px)}
  .project-tile figcaption{display:block;padding-top:8px}
  .project-tile figcaption span{display:block;margin-top:3px}
  .projects-close{padding-top:2px}
 }
-@media print{.overview-layout{display:block}.project-calendar{margin-top:24px}.project-tile img{height:150px}.projects-grid{grid-template-columns:repeat(3,1fr)}}
+@media print{.project-tile img{height:150px}.projects-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* Overview v2: isolated bar classes prevent inherited component spacing. */
+.nr-overview{display:grid;gap:24px;min-width:0}
+.nr-overview-header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:4vw}
+.nr-overview-intro .eyebrow{margin:0 0 12px}
+.nr-overview-intro .section-title{font-size:clamp(2.2rem,3.3vw,3.5rem);line-height:1.04;letter-spacing:-.04em;margin:0 0 12px}
+.nr-overview-intro>p:last-child{font-size:1rem;line-height:1.45;color:var(--muted);margin:0}
+.nr-overview-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0}
+.nr-overview-summary>div{min-width:0;padding:2px 20px}
+.nr-overview-summary>div:first-child{padding-left:0}
+.nr-overview-summary>div+div{border-left:1px solid var(--line)}
+.nr-overview-summary dt{font-size:.875rem;line-height:1.35;color:var(--muted);margin-bottom:12px}
+.nr-overview-summary dd{margin:0;color:var(--green);font:400 clamp(2rem,2.8vw,3rem)/1 Georgia,serif;letter-spacing:-.03em}
+.nr-overview-summary dd small{display:block;font:400 .875rem/1.4 Inter,Arial,sans-serif;letter-spacing:0;margin-top:10px;color:var(--muted)}
+.nr-plan{--nr-label-width:280px;--nr-row-gap:24px;min-width:0;background:rgba(255,253,248,.6);padding:22px 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nr-plan-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;margin-bottom:20px}
+.nr-plan-heading h2{font:700 1.05rem/1.35 Inter,Arial,sans-serif;margin:0;color:var(--green)}
+.nr-plan-heading>span{font-size:.875rem;line-height:1.4;color:var(--muted)}
+.nr-plan-axis,.nr-plan-row{display:grid;grid-template-columns:var(--nr-label-width) minmax(0,1fr);gap:var(--nr-row-gap);align-items:center}
+.nr-plan-axis{font-size:.875rem;line-height:1.35;color:var(--muted);padding-bottom:8px}
+.nr-plan-months{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;text-align:center}
+.nr-plan-rows{list-style:none;margin:0;padding:0}
+.nr-plan-row{padding:14px 0;border-top:1px solid rgba(214,205,188,.65)}
+.nr-plan-label{min-width:0}
+.nr-plan-label>div{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 12px}
+.nr-plan-label strong{font-size:1rem;line-height:1.35;color:var(--green)}
+.nr-plan-period{font-size:.875rem;line-height:1.35;color:var(--copper)}
+.nr-plan-label p{font-size:.875rem;line-height:1.4;color:var(--muted);margin:4px 0 0}
+.nr-plan-rail{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;min-width:0;height:16px;min-height:16px;max-height:16px;padding:0;margin:0;align-items:center;overflow:hidden;border-radius:3px;background:repeating-linear-gradient(to right,rgba(104,115,111,.08) 0,rgba(104,115,111,.08) calc(10% - 3px),transparent calc(10% - 3px),transparent 10%)}
+.nr-plan-bar{box-sizing:border-box;display:block;position:static;grid-column:var(--nr-start)/span var(--nr-span);grid-row:1;align-self:center;height:12px;min-height:12px;max-height:12px;padding:0;margin:0;border:0;border-radius:3px;line-height:0;overflow:hidden}
+.nr-plan-bar--setup{background:var(--sand)}
+.nr-plan-bar--build{background:var(--green)}
+.nr-plan-bar--window{background:rgba(18,63,54,.14);border:1px dashed var(--green)}
+.nr-plan-bar--handover{background:rgba(175,90,45,.1);border:1px solid var(--sand)}
+.nr-plan-bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;margin-top:12px;padding-top:16px;border-top:1px solid var(--line)}
+.nr-plan-legend{display:flex;flex-wrap:wrap;gap:10px 16px;font-size:.875rem;line-height:1.35;color:var(--muted)}
+.nr-plan-legend>span{display:flex;align-items:center;gap:6px}
+.nr-plan-legend>span:before{content:"";width:10px;height:10px;border-radius:2px;flex:none}
+.nr-key-setup:before{background:var(--sand)}
+.nr-key-build:before{background:var(--green)}
+.nr-key-window:before{background:rgba(18,63,54,.14);border:1px dashed var(--green)}
+.nr-plan-bottom>p{font-size:.875rem;line-height:1.4;color:var(--muted);margin:0}
+.nr-plan-bottom>p strong{font-weight:600;color:var(--green)}
+@media(max-width:1100px){.nr-plan{--nr-label-width:240px;--nr-row-gap:20px;padding:20px}.nr-overview-summary>div{padding:2px 14px}}
+@media(max-width:800px){.nr-overview-header{grid-template-columns:minmax(0,1fr);gap:22px}.nr-overview-summary{border-top:1px solid var(--line);padding-top:18px}.nr-overview-intro .section-title{font-size:2.5rem}.nr-plan{--nr-label-width:210px;--nr-row-gap:16px}}
+@media(max-width:600px){
+ .nr-overview{gap:22px}
+ .nr-overview-intro .section-title{font-size:clamp(2.15rem,8vw,2.75rem)}
+ .nr-overview-summary>div{padding:0 10px}.nr-overview-summary dt{font-size:.875rem;margin-bottom:10px}.nr-overview-summary dd{font-size:2rem}.nr-overview-summary dd small{margin-top:7px}
+ .nr-plan{padding:18px 16px}
+ .nr-plan-heading{margin-bottom:16px}
+ .nr-plan-axis{display:none}
+ .nr-plan-row{grid-template-columns:minmax(0,1fr);gap:12px;padding:16px 0}
+ .nr-plan-label strong{font-size:1rem}
+ .nr-plan-label p{max-width:290px}
+ .nr-plan-rail{width:100%}
+ .nr-plan-bottom{display:grid;gap:14px;padding-top:16px}
+ .nr-plan-legend{gap:10px 14px}
+}
+@media(min-width:901px) and (max-height:760px){
+ .nr-overview{gap:18px}.nr-overview-intro .section-title{font-size:2.3rem}.nr-overview-intro .eyebrow{margin-bottom:8px}
+ .nr-plan{padding:16px 22px}.nr-plan-heading{margin-bottom:14px}.nr-plan-row{padding:10px 0}.nr-plan-bottom{margin-top:8px;padding-top:12px}
+}
+@media print{.nr-overview-header{display:grid}.nr-plan{break-inside:avoid}}
 </style></head><body><header class="topbar"><a class="brand-pair" href="/" aria-label="NorthReach y Amplify · inicio"><img class="northreach-lockup" src="/assets/northreach-logo.png" alt="NorthReach"><i class="brand-divider" aria-hidden="true"></i><span class="amplify-lockup"><img src="/assets/amplify-logo-oficial.png" alt="Amplify Developments LLC" width="1920" height="1080"></span></a><div class="topbar-meta"><select id="jump" aria-label="Ir a una sección"></select><b id="counter">01 / 11</b></div></header>
 <main class="deck" id="deck"><section class="slide commercial is-active" data-key="portada" data-title="0 · Alineación" aria-hidden="false"><nav class="phase-timeline" aria-label="Línea del tiempo"><a href="#portada" aria-current="step" class=""><span>0</span><b>Alineación</b></a><a href="#pre-purchase" class=""><span>1</span><b>Pre-purchase</b></a><a href="#purchase" class=""><span>2</span><b>Purchase</b></a><a href="#pre-construction" class=""><span>3</span><b>Pre-construction</b></a><a href="#loan" class=""><span>4</span><b>Loan · si aplica</b></a><a href="#gc" class=""><span>5</span><b>Contratación GC</b></a><a href="#construccion" class=""><span>6</span><b>Construcción</b></a><a href="#entrega" class=""><span>7</span><b>Entrega</b></a><a href="#exit" class=""><span>8</span><b>Exit · sale or lease</b></a><a href="#overview" class=""><span>9</span><b>Overview</b></a><a href="#proyectos" class=""><span>10</span><b>Proyectos</b></a></nav><div class="commercial-content"><div class="commercial-copy"><p class="eyebrow">Etapa 0 · NorthReach / Amplify</p><h1 class="section-title">Alineación de objetivos<br>y contratación.</h1><p class="commercial-lede">Tu proyecto empieza con una visión compartida.</p><ul class="stage-themes" style="--theme-count:3" aria-label="Conceptos de esta etapa"><li>Objetivo</li><li>Presupuesto</li><li>Estrategia</li></ul><p class="commercial-note">Alineamos presupuesto, objetivo —venta o renta— y tu nivel de participación. Dejamos por escrito el alcance, los honorarios y quién toma cada decisión.</p></div><figure class="phase-visual project-visual"><img src="/proceso-residencial/homer-perspectiva-umber.jpg" alt="Vista diagonal conceptual de las cinco casas del proyecto Homer, basada en la propuesta de UMBER" width="1672" height="941" style="object-fit:contain" fetchpriority="high" decoding="async"></figure></div></section><section class="slide commercial " data-key="pre-purchase" data-title="1 · Pre-purchase" aria-hidden="true"><nav class="phase-timeline" aria-label="Línea del tiempo"><a href="#portada" class="done"><span>0</span><b>Alineación</b></a><a href="#pre-purchase" aria-current="step" class=""><span>1</span><b>Pre-purchase</b></a><a href="#purchase" class=""><span>2</span><b>Purchase</b></a><a href="#pre-construction" class=""><span>3</span><b>Pre-construction</b></a><a href="#loan" class=""><span>4</span><b>Loan · si aplica</b></a><a href="#gc" class=""><span>5</span><b>Contratación GC</b></a><a href="#construccion" class=""><span>6</span><b>Construcción</b></a><a href="#entrega" class=""><span>7</span><b>Entrega</b></a><a href="#exit" class=""><span>8</span><b>Exit · sale or lease</b></a><a href="#overview" class=""><span>9</span><b>Overview</b></a><a href="#proyectos" class=""><span>10</span><b>Proyectos</b></a></nav><div class="commercial-content"><div class="commercial-copy"><p class="eyebrow">Etapa 1 · NorthReach / Amplify</p><h1 class="section-title">Encontrar el terreno<br>correcto.</h1><p class="commercial-lede">La oportunidad debe encajar contigo, no al revés.</p><ul class="stage-themes" style="--theme-count:3" aria-label="Conceptos de esta etapa"><li>Búsqueda</li><li>Comparativa</li><li>Oferta</li></ul><p class="commercial-note">Comparamos ubicación, acceso a servicios y potencial de construcción con tu presupuesto. Seleccionamos las mejores opciones y definimos qué revisar antes de comprometer la compra.</p></div><figure class="phase-visual project-visual"><img src="/landev2/assets/cherokee/03-cenital.webp" alt="Implantación conceptual de Cherokee para explorar el potencial del terreno, las viviendas y los accesos" width="2084" height="755" loading="lazy" decoding="async"></figure></div></section><section class="slide commercial " data-key="purchase" data-title="2 · Purchase" aria-hidden="true"><nav class="phase-timeline" aria-label="Línea del tiempo"><a href="#portada" class="done"><span>0</span><b>Alineación</b></a><a href="#pre-purchase" class="done"><span>1</span><b>Pre-purchase</b></a><a href="#purchase" aria-current="step" class=""><span>2</span><b>Purchase</b></a><a href="#pre-construction" class=""><span>3</span><b>Pre-construction</b></a><a href="#loan" class=""><span>4</span><b>Loan · si aplica</b></a><a href="#gc" class=""><span>5</span><b>Contratación GC</b></a><a href="#construccion" class=""><span>6</span><b>Construcción</b></a><a href="#entrega" class=""><span>7</span><b>Entrega</b></a><a href="#exit" class=""><span>8</span><b>Exit · sale or lease</b></a><a href="#overview" class=""><span>9</span><b>Overview</b></a><a href="#proyectos" class=""><span>10</span><b>Proyectos</b></a></nav><div class="commercial-content"><div class="commercial-copy"><p class="eyebrow">Etapa 2 · NorthReach / Amplify</p><h1 class="section-title">Comprar con<br>claridad.</h1><p class="commercial-lede">Validamos lo importante antes de firmar.</p><p class="commercial-note">Coordinamos con especialistas la revisión del título, las restricciones y la viabilidad del terreno. Con esos hallazgos decidimos si avanzar, negociar condiciones o descartar la compra.</p></div><figure class="purchase-story" aria-label="Revisión del terreno, título y cierre de compra">
 <div class="purchase-site"><img src="/landev2/assets/location/cherokee/02-acercamiento-real.webp" alt="Vista satelital de Cherokee con el predio delimitado como referencia GIS" width="1800" height="1256" loading="lazy" decoding="async"><span class="purchase-site-label">Cherokee · Conroe, Texas</span></div>
@@ -278,14 +334,13 @@
 <li aria-label="Instalaciones: meses 3 a 5"><span class="build-phase-name">Instalaciones</span><div class="build-track" aria-hidden="true"><span class="build-bar" style="--start:3;--span:3"></span></div></li>
 <li aria-label="Acabados: meses 5 a 8, con cierre estimado entre los meses 6 y 8"><span class="build-phase-name">Acabados</span><div class="build-track" aria-hidden="true"><span class="build-bar build-bar-finish" style="--start:5;--span:2"></span><span class="build-bar build-bar-window" style="--start:7;--span:2"></span></div></li>
 </ol></div><p class="commercial-note">NorthReach da seguimiento y Amplify ejecuta su alcance de obra. Revisamos avances, inspecciones y pagos por etapa; los ajustes de costo o calendario se presentan para autorización.</p></div><figure class="phase-visual project-visual construction-sequence"><img src="/proceso-residencial/media/homer-secuencia-cenital-v2.jpg" alt="Secuencia aérea ilustrativa con IA inspirada en Homer: de izquierda a derecha, cimentación, estructura, techumbre, cerramientos y casa terminada; no es avance real de obra" width="1280" height="720" loading="lazy" decoding="async"><ol class="sequence-steps" aria-label="Etapas ilustradas de izquierda a derecha"><li>Cimentación</li><li>Estructura</li><li>Techumbre</li><li>Cerramientos</li><li>Terminada</li></ol></figure></div></section><section class="slide commercial " data-key="entrega" data-title="7 · Entrega" aria-hidden="true"><nav class="phase-timeline" aria-label="Línea del tiempo"><a href="#portada" class="done"><span>0</span><b>Alineación</b></a><a href="#pre-purchase" class="done"><span>1</span><b>Pre-purchase</b></a><a href="#purchase" class="done"><span>2</span><b>Purchase</b></a><a href="#pre-construction" class="done"><span>3</span><b>Pre-construction</b></a><a href="#loan" class="done"><span>4</span><b>Loan · si aplica</b></a><a href="#gc" class="done"><span>5</span><b>Contratación GC</b></a><a href="#construccion" class="done"><span>6</span><b>Construcción</b></a><a href="#entrega" aria-current="step" class=""><span>7</span><b>Entrega</b></a><a href="#exit" class=""><span>8</span><b>Exit · sale or lease</b></a><a href="#overview" class=""><span>9</span><b>Overview</b></a><a href="#proyectos" class=""><span>10</span><b>Proyectos</b></a></nav><div class="commercial-content"><div class="commercial-copy"><p class="eyebrow">Etapa 7 · NorthReach / Amplify</p><h1 class="section-title">Listo para<br>el siguiente capítulo.</h1><p class="commercial-lede">Revisamos los detalles antes de entregar.</p><ul class="stage-themes stage-themes-four" style="--theme-count:4" aria-label="Conceptos de esta etapa"><li>Inspecciones</li><li>Punch list</li><li>Documentación</li><li>Llaves</li></ul><p class="commercial-note">Hacemos el recorrido final y una lista de pendientes —punch list—. Revisamos correcciones, documentación y garantías aplicables antes de formalizar la entrega y recibir las llaves.</p></div><figure class="phase-visual project-visual"><img src="/landev2/assets/tuskegee/interior-conceptual.jpg" alt="Interior conceptual de Tuskegee para definir acabados y revisar el producto esperado" width="1752" height="897" loading="lazy" decoding="async"></figure></div></section><section class="slide commercial " data-key="exit" data-title="8 · Exit · sale or lease" aria-hidden="true"><nav class="phase-timeline" aria-label="Línea del tiempo"><a href="#portada" class="done"><span>0</span><b>Alineación</b></a><a href="#pre-purchase" class="done"><span>1</span><b>Pre-purchase</b></a><a href="#purchase" class="done"><span>2</span><b>Purchase</b></a><a href="#pre-construction" class="done"><span>3</span><b>Pre-construction</b></a><a href="#loan" class="done"><span>4</span><b>Loan · si aplica</b></a><a href="#gc" class="done"><span>5</span><b>Contratación GC</b></a><a href="#construccion" class="done"><span>6</span><b>Construcción</b></a><a href="#entrega" class="done"><span>7</span><b>Entrega</b></a><a href="#exit" aria-current="step" class=""><span>8</span><b>Exit · sale or lease</b></a><a href="#overview" class=""><span>9</span><b>Overview</b></a><a href="#proyectos" class=""><span>10</span><b>Proyectos</b></a></nav><div class="commercial-content"><div class="commercial-copy"><p class="eyebrow">Etapa 8 · NorthReach / Amplify</p><h1 class="section-title">Vender o rentar.<br>Activar tu estrategia.</h1><p class="commercial-lede">La construcción termina. Tu siguiente etapa comienza.</p><ul class="stage-themes" style="--theme-count:3" aria-label="Conceptos de esta etapa"><li>Comercialización</li><li>Venta o renta</li><li>Cierre</li></ul><p class="commercial-note">Para venta, coordinamos la comercialización y el cierre; para renta, la preparación del inmueble y el inicio de operación. Acordamos contigo el alcance de cada ruta.</p><a class="contact-cta" href="/contact.html">Hablemos de tu proyecto</a></div><figure class="phase-visual project-visual"><img src="/landev2/assets/cherokee/01-fachada.webp" alt="Fachada conceptual de una vivienda de Cherokee para ilustrar la estrategia de venta o renta" width="1312" height="1199" loading="lazy" decoding="async"></figure></div></section><section class="slide commercial overview-slide" data-key="overview" data-title="9 · Overview general" aria-hidden="true"><nav class="phase-timeline" aria-label="Línea del tiempo"><a href="#portada" class="done"><span>0</span><b>Alineación</b></a><a href="#pre-purchase" class="done"><span>1</span><b>Pre-purchase</b></a><a href="#purchase" class="done"><span>2</span><b>Purchase</b></a><a href="#pre-construction" class="done"><span>3</span><b>Pre-construction</b></a><a href="#loan" class="done"><span>4</span><b>Loan · si aplica</b></a><a href="#gc" class="done"><span>5</span><b>Contratación GC</b></a><a href="#construccion" class="done"><span>6</span><b>Construcción</b></a><a href="#entrega" class="done"><span>7</span><b>Entrega</b></a><a href="#exit" class="done"><span>8</span><b>Exit · sale or lease</b></a><a href="#overview" aria-current="step" class=""><span>9</span><b>Overview</b></a><a href="#proyectos" class=""><span>10</span><b>Proyectos</b></a></nav>
-<div class="overview-layout"><div class="overview-copy"><p class="eyebrow">9 · Overview general</p><h1 class="section-title">Todo el proyecto.<br>Una sola ruta.</h1><p class="commercial-lede">Primero preparamos la inversión. Después construimos y entregamos.</p>
-<dl class="overview-metrics"><div><dt>Preparación</dt><dd>~2 <small>meses</small></dd></div><div><dt>Construcción</dt><dd>6–8 <small>meses</small></dd></div><div><dt>Hasta la entrega</dt><dd>8–10 <small>meses</small></dd></div></dl>
-<p class="overview-copy-note">Empresa, terreno, planos, permisos y financiamiento se coordinan antes del arranque de obra.</p></div>
-<div class="project-calendar" role="group" aria-labelledby="project-calendar-title"><div class="project-calendar-heading"><h2 id="project-calendar-title">Calendario orientativo</h2><span>Meses desde el inicio</span></div>
-<div class="calendar-axis" aria-hidden="true"><span>Fase</span><div class="calendar-months"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span></div></div>
-<ol class="calendar-rows"><li aria-label="Empresa y objetivos: mes 1"><span class="calendar-phase">Empresa y objetivos</span><div class="calendar-track" aria-hidden="true"><span class="calendar-bar preparation" style="--start:1;--span:1"></span></div></li><li aria-label="Terreno y cierre: meses 1 a 2"><span class="calendar-phase">Terreno y cierre</span><div class="calendar-track" aria-hidden="true"><span class="calendar-bar preparation" style="--start:1;--span:2"></span></div></li><li aria-label="Planos, permisos y contratación del GC: meses 1 a 2"><span class="calendar-phase">Planos, permisos y GC</span><div class="calendar-track" aria-hidden="true"><span class="calendar-bar preparation" style="--start:1;--span:2"></span></div></li><li aria-label="Crédito, si aplica: meses 1 a 2"><span class="calendar-phase">Crédito · si aplica</span><div class="calendar-track" aria-hidden="true"><span class="calendar-bar preparation" style="--start:1;--span:2"></span></div></li><li aria-label="Cimentación: mes 3"><span class="calendar-phase">Cimentación</span><div class="calendar-track" aria-hidden="true"><span class="calendar-bar work" style="--start:3;--span:1"></span></div></li><li aria-label="Estructura: meses 4 a 5"><span class="calendar-phase">Estructura</span><div class="calendar-track" aria-hidden="true"><span class="calendar-bar work" style="--start:4;--span:2"></span></div></li><li aria-label="Instalaciones: meses 5 a 7"><span class="calendar-phase">Instalaciones</span><div class="calendar-track" aria-hidden="true"><span class="calendar-bar work" style="--start:5;--span:3"></span></div></li><li aria-label="Acabados y entrega: meses 7 a 10, con cierre estimado entre los meses 8 y 10"><span class="calendar-phase">Acabados y entrega</span><div class="calendar-track" aria-hidden="true"><span class="calendar-bar work" style="--start:7;--span:2"></span><span class="calendar-bar delivery-window" style="--start:9;--span:2"></span></div></li></ol>
-<div class="calendar-key" aria-label="Leyenda del calendario"><span class="key-preparation">Preparación</span><span class="key-work">Obra</span><span class="key-window">Ventana de entrega</span></div>
-<div class="overview-exit"><strong>Después de la entrega</strong><span>Venta o renta según tu estrategia y las condiciones del mercado.</span></div></div></div></section><section class="slide commercial projects-slide" data-key="proyectos" data-title="10 · Galería de proyectos" aria-hidden="true"><nav class="phase-timeline" aria-label="Línea del tiempo"><a href="#portada" class="done"><span>0</span><b>Alineación</b></a><a href="#pre-purchase" class="done"><span>1</span><b>Pre-purchase</b></a><a href="#purchase" class="done"><span>2</span><b>Purchase</b></a><a href="#pre-construction" class="done"><span>3</span><b>Pre-construction</b></a><a href="#loan" class="done"><span>4</span><b>Loan · si aplica</b></a><a href="#gc" class="done"><span>5</span><b>Contratación GC</b></a><a href="#construccion" class="done"><span>6</span><b>Construcción</b></a><a href="#entrega" class="done"><span>7</span><b>Entrega</b></a><a href="#exit" class="done"><span>8</span><b>Exit · sale or lease</b></a><a href="#overview" class="done"><span>9</span><b>Overview</b></a><a href="#proyectos" aria-current="step" class=""><span>10</span><b>Proyectos</b></a></nav><div class="projects-content"><div class="projects-heading"><div><p class="eyebrow">10 · Galería de proyectos</p><h1 class="section-title">Espacios que toman forma.</h1></div><span class="gallery-status">Renders provisionales</span></div><div class="projects-grid"><figure class="project-tile" data-project-slot="1"><img src="/proceso-residencial/homer-perspectiva-umber.jpg" alt="Render conceptual de Homer — Fachadas" width="1672" height="941" loading="lazy" decoding="async"><figcaption><strong>Homer</strong><span>Fachadas</span></figcaption></figure><figure class="project-tile" data-project-slot="2"><img src="/ricz-7241/wheatley-concept.jpg" alt="Render conceptual de Wheatley — Arquitectura" width="1536" height="1024" loading="lazy" decoding="async"><figcaption><strong>Wheatley</strong><span>Arquitectura</span></figcaption></figure><figure class="project-tile" data-project-slot="3"><img src="/landev2/assets/cherokee/01-fachada.webp" alt="Render conceptual de Cherokee — Fachada" width="1312" height="1199" loading="lazy" decoding="async"><figcaption><strong>Cherokee</strong><span>Fachada</span></figcaption></figure><figure class="project-tile" data-project-slot="4"><img src="/landev2/assets/cherokee/04-interiores.webp" alt="Render conceptual de Cherokee — Interiores" width="1774" height="887" loading="lazy" decoding="async"><figcaption><strong>Cherokee</strong><span>Interiores</span></figcaption></figure><figure class="project-tile" data-project-slot="5"><img src="/landev2/assets/tuskegee/fachada-conceptual.jpg" alt="Render conceptual de Tuskegee — Fachada" width="1774" height="887" loading="lazy" decoding="async"><figcaption><strong>Tuskegee</strong><span>Fachada</span></figcaption></figure><figure class="project-tile" data-project-slot="6"><img src="/landev2/assets/cherokee/02-tres-niveles.webp" alt="Render conceptual de Cherokee — Distribución" width="1536" height="1024" loading="lazy" decoding="async"><figcaption><strong>Cherokee</strong><span>Distribución</span></figcaption></figure></div><div class="projects-close"><p>Próximamente, fotografías de proyectos terminados.</p><a class="contact-cta" href="/contact.html">Hablemos de tu proyecto</a></div></div></section></main><nav class="controls" aria-label="Navegación de presentación"><button id="prev" type="button">Anterior</button><div class="dots" id="dots"></div><button id="next" type="button">Siguiente</button></nav><noscript><p class="noscript">Activa JavaScript para recorrer la presentación, o contacta a NorthReach desde <a href="/contact.html">Contacto</a>.</p></noscript>
+<div class="nr-overview">
+<header class="nr-overview-header"><div class="nr-overview-intro"><p class="eyebrow">9 · Vista general</p><h1 class="section-title">De la idea<br>a las llaves.</h1><p>Una ruta para preparar, construir y entregar.</p></div>
+<dl class="nr-overview-summary"><div><dt>Preparación</dt><dd>2<small>meses aprox.</small></dd></div><div><dt>Construcción</dt><dd>6–8<small>meses de obra</small></dd></div><div><dt>Hasta la entrega</dt><dd>8–10<small>meses estimados</small></dd></div></dl></header>
+<div class="nr-plan" role="group" aria-labelledby="nr-plan-title"><div class="nr-plan-heading"><h2 id="nr-plan-title">Tu proyecto en el tiempo</h2><span>Calendario estimado · meses desde el inicio</span></div>
+<div class="nr-plan-axis" aria-hidden="true"><span>Momentos clave</span><div class="nr-plan-months"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span></div></div>
+<ol class="nr-plan-rows"><li class="nr-plan-row" aria-label="Empresa y objetivos, mes 1"><div class="nr-plan-label"><div><strong>Empresa y objetivos</strong><span class="nr-plan-period">Mes 1</span></div><p>Formalización y estrategia de inversión</p></div><div class="nr-plan-rail" aria-hidden="true"><span class="nr-plan-bar nr-plan-bar--setup" style="--nr-start:1;--nr-span:1"></span></div></li><li class="nr-plan-row" aria-label="Preparación del proyecto, meses 1 a 2"><div class="nr-plan-label"><div><strong>Preparación del proyecto</strong><span class="nr-plan-period">Meses 1–2</span></div><p>Terreno, planos, permisos, GC y crédito si aplica</p></div><div class="nr-plan-rail" aria-hidden="true"><span class="nr-plan-bar nr-plan-bar--setup" style="--nr-start:1;--nr-span:2"></span></div></li><li class="nr-plan-row" aria-label="Construcción, inicia en el mes 3 y concluye entre los meses 8 y 10"><div class="nr-plan-label"><div><strong>Construcción</strong><span class="nr-plan-period">6–8 meses</span></div><p>Cimentación, estructura, instalaciones y acabados</p></div><div class="nr-plan-rail" aria-hidden="true"><span class="nr-plan-bar nr-plan-bar--build" style="--nr-start:3;--nr-span:6"></span><span class="nr-plan-bar nr-plan-bar--window" style="--nr-start:9;--nr-span:2"></span></div></li><li class="nr-plan-row" aria-label="Ventana estimada de entrega, meses 8 a 10"><div class="nr-plan-label"><div><strong>Entrega</strong><span class="nr-plan-period">Meses 8–10</span></div><p>Revisión final, pendientes y llaves</p></div><div class="nr-plan-rail" aria-hidden="true"><span class="nr-plan-bar nr-plan-bar--handover" style="--nr-start:8;--nr-span:3"></span></div></li></ol>
+<div class="nr-plan-bottom"><div class="nr-plan-legend"><span class="nr-key-setup">Preparación</span><span class="nr-key-build">Obra</span><span class="nr-key-window">Rango estimado de cierre</span></div><p><strong>Después de la entrega:</strong> venta o renta según tu estrategia.</p></div></div></div></section><section class="slide commercial projects-slide" data-key="proyectos" data-title="10 · Galería de proyectos" aria-hidden="true"><nav class="phase-timeline" aria-label="Línea del tiempo"><a href="#portada" class="done"><span>0</span><b>Alineación</b></a><a href="#pre-purchase" class="done"><span>1</span><b>Pre-purchase</b></a><a href="#purchase" class="done"><span>2</span><b>Purchase</b></a><a href="#pre-construction" class="done"><span>3</span><b>Pre-construction</b></a><a href="#loan" class="done"><span>4</span><b>Loan · si aplica</b></a><a href="#gc" class="done"><span>5</span><b>Contratación GC</b></a><a href="#construccion" class="done"><span>6</span><b>Construcción</b></a><a href="#entrega" class="done"><span>7</span><b>Entrega</b></a><a href="#exit" class="done"><span>8</span><b>Exit · sale or lease</b></a><a href="#overview" class="done"><span>9</span><b>Overview</b></a><a href="#proyectos" aria-current="step" class=""><span>10</span><b>Proyectos</b></a></nav><div class="projects-content"><div class="projects-heading"><div><p class="eyebrow">10 · Galería de proyectos</p><h1 class="section-title">Espacios que toman forma.</h1></div><span class="gallery-status">Renders provisionales</span></div><div class="projects-grid"><figure class="project-tile" data-project-slot="1"><img src="/proceso-residencial/homer-perspectiva-umber.jpg" alt="Render conceptual de Homer — Fachadas" width="1672" height="941" loading="lazy" decoding="async"><figcaption><strong>Homer</strong><span>Fachadas</span></figcaption></figure><figure class="project-tile" data-project-slot="2"><img src="/ricz-7241/wheatley-concept.jpg" alt="Render conceptual de Wheatley — Arquitectura" width="1536" height="1024" loading="lazy" decoding="async"><figcaption><strong>Wheatley</strong><span>Arquitectura</span></figcaption></figure><figure class="project-tile" data-project-slot="3"><img src="/landev2/assets/cherokee/01-fachada.webp" alt="Render conceptual de Cherokee — Fachada" width="1312" height="1199" loading="lazy" decoding="async"><figcaption><strong>Cherokee</strong><span>Fachada</span></figcaption></figure><figure class="project-tile" data-project-slot="4"><img src="/landev2/assets/cherokee/04-interiores.webp" alt="Render conceptual de Cherokee — Interiores" width="1774" height="887" loading="lazy" decoding="async"><figcaption><strong>Cherokee</strong><span>Interiores</span></figcaption></figure><figure class="project-tile" data-project-slot="5"><img src="/landev2/assets/tuskegee/fachada-conceptual.jpg" alt="Render conceptual de Tuskegee — Fachada" width="1774" height="887" loading="lazy" decoding="async"><figcaption><strong>Tuskegee</strong><span>Fachada</span></figcaption></figure><figure class="project-tile" data-project-slot="6"><img src="/landev2/assets/cherokee/02-tres-niveles.webp" alt="Render conceptual de Cherokee — Distribución" width="1536" height="1024" loading="lazy" decoding="async"><figcaption><strong>Cherokee</strong><span>Distribución</span></figcaption></figure></div><div class="projects-close"><p>Próximamente, fotografías de proyectos terminados.</p><a class="contact-cta" href="/contact.html">Hablemos de tu proyecto</a></div></div></section></main><nav class="controls" aria-label="Navegación de presentación"><button id="prev" type="button">Anterior</button><div class="dots" id="dots"></div><button id="next" type="button">Siguiente</button></nav><noscript><p class="noscript">Activa JavaScript para recorrer la presentación, o contacta a NorthReach desde <a href="/contact.html">Contacto</a>.</p></noscript>
 <script>
 const slides=[...document.querySelectorAll('.slide')],dots=document.getElementById('dots'),counter=document.getElementById('counter'),jump=document.getElementById('jump');let current=0,touchX=0,touchTarget=null;
 slides.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',s.dataset.title);b.onclick=()=>go(i);dots.appendChild(b);const o=document.createElement('option');o.value=i;o.textContent=s.dataset.title;jump.appendChild(o)});
